@@ -256,4 +256,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/abinash123hg/leetcodechallange/tree/master/0387-first-unique-character-in-a-string) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/abinash123hg/leetcodechallange/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
